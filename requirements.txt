@@ -1,0 +1,5 @@
+aiogram[fast]
+asyncpg
+python-dotenv
+lxml
+qrcode[pil]
